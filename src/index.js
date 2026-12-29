@@ -169,6 +169,8 @@ re-check the same page twice.</p>
 <li>API: <code>GET /api/v1/search?q=</code> · <code>GET /api/v1/stats</code> ·
 <code>GET /api/v1/export</code> (full export)</li>
 <li>Public accounts: <a href="#">(placeholder — public ledger link to come)</a></li>
+<li>Community: <a href="https://musewins.dev">MuseWins</a> — sourced cases
+of what Muse can actually do</li>
 </ul>
 <p><strong>Disclaimer:</strong> Muse Commons is a community-run public
 facility. It is not affiliated with Meta and is not an official product.</p>
