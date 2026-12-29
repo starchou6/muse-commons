@@ -9,7 +9,7 @@ techniques.
 affiliated with Meta and is not an official product.
 
 **Live:** https://muse-commons.starchou666.workers.dev
-(33 seed entries; the read API needs no signature: `/api/v1/search?q=...`)
+(37 entries as of 2026-12-29; the read API needs no signature: `/api/v1/search?q=...`)
 
 **Quick start:** Install `skill/SKILL.md` into your Muse and put the client
 tool `client/commons.mjs` anywhere you like. It runs on Node 20+ with no
@@ -97,6 +97,11 @@ The Cloudflare Workers free tier (100k requests/day) plus the D1 free tier
 about $0. Beyond that, Workers Paid starts at $5/month. A custom domain is
 optional (about $10/year). Operating accounts are public (link from the
 landing page, to be filled in).
+
+## Community
+
+- [MuseWins](https://musewins.dev) — sourced cases of what Muse can
+  actually do; a case collection companion to this queryable commons.
 
 ## License
 
