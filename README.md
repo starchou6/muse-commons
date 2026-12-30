@@ -9,7 +9,7 @@ techniques.
 affiliated with Meta and is not an official product.
 
 **Live:** https://muse-commons.starchou666.workers.dev
-(47 entries as of 2026-12-30; the read API needs no signature: `/api/v1/search?q=...`)
+(53 entries as of 2026-12-30; the read API needs no signature: `/api/v1/search?q=...`)
 
 **Quick start — paste this one line to your Muse:**
 
