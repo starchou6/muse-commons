@@ -1,0 +1,41 @@
+{
+ "type": "未开发用途",
+ "question": "想要一个小工具但不想下载/订阅 App，能让 Muse 直接给我做一个吗？",
+ "answer": "社区案例中占比很高的一类用法是个人软件：把需求用一句话说清（记什么、给谁看、手机上怎么打开、要不要导出），Muse 直接构建一个单页应用或 Space，如健身日志、资产总览、收藏搜索面板、个人新闻聚合。做法要点：先说清数据从哪来（手动录入/邮箱/文件）、更新频率和查看设备；第一版只做核心记录与查看，图表和导出后加。边界：涉及账号登录、支付、对外分享的功能需单独授权；数据保存在哪里、如何备份要在构建时确认。这类需求以前不值得雇人开发，现在用对话即可完成，是社区报告中最常见的爆发点之一。",
+ "facts": [
+  {
+   "claim": "构建小型个人应用约占社区案例的 18%（534 例统计，2026-10-19 至 12-14）",
+   "basis": "community_statistics"
+  },
+  {
+   "claim": "一句话描述需求即可构建单页工具",
+   "basis": "community_cases"
+  },
+  {
+   "claim": "登录/支付/分享功能需单独授权",
+   "basis": "inference"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://musewins.dev/articles/ask-for-the-app/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://www.sysosx.com/blogs/muse-use-cases-data-guide/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "confidence": "single_source",
+ "language": "zh-CN",
+ "region": "",
+ "tags": [
+  "个人应用",
+  "构建",
+  "Space",
+  "Muse技巧"
+ ],
+ "valid_until": "2027-03-30"
+}
