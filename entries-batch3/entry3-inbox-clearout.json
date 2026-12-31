@@ -1,0 +1,41 @@
+{
+ "type": "技巧",
+ "question": "邮箱里几万封促销邮件，怎么让 Muse 安全清理而不误删重要邮件？",
+ "answer": "社区多例报告的安全顺序：先分类打标签并报数，再经用户确认才删除。典型流程：Muse 按类别（促销/订阅/通知/重要）给存量邮件打标签，报告每类数量和拟删范围；用户确认后把促销与过期订阅移入回收站（可恢复），重要邮件保留并建规则持续分流。社区案例报告过一次清理数万封、未读清零（作者自述，未经独立核实）。边界：删除是不可逆风险动作，必须先报数后确认；涉及账单、合同、证件类邮件默认保留；清理后设持续规则，否则数月后重新堆积。",
+ "facts": [
+  {
+   "claim": "先打标签报数、确认后删除是社区案例的共同顺序",
+   "basis": "community_cases"
+  },
+  {
+   "claim": "单次清理数万封为作者自述",
+   "basis": "community_case_reported"
+  },
+  {
+   "claim": "删除前必须报数确认",
+   "basis": "inference"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://musewins.dev/articles/caught-it-cleaned-it-kept-watch/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://www.useofmuse.com/guides/muse-for-getting-things-done/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "confidence": "single_source",
+ "language": "zh-CN",
+ "region": "",
+ "tags": [
+  "邮箱清理",
+  "收件箱",
+  "批量处理",
+  "Muse技巧"
+ ],
+ "valid_until": "2027-03-30"
+}
