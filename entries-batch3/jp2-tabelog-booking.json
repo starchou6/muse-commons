@@ -1,0 +1,41 @@
+{
+ "confidence": "single_source",
+ "language": "en",
+ "region": "JP",
+ "valid_until": "2027-03-30",
+ "type": "技巧",
+ "question": "How do I read Tabelog scores and book a small restaurant in Japan without speaking Japanese?",
+ "answer": "Tabelog scores run far lower than Google: 3.50–3.99 is roughly the top 3% of restaurants and already a strong score, 4.00+ is about the top 0.07%, and below 3.50 (about 97%) includes plenty of good new or local places with few reviews. Scores are weighted by reviewer experience, not a plain average. For booking: listings with an Online reservation tag can be booked on Tabelog's English site, which charges a ¥440 per person system fee (generally non-refundable) on top of the meal; the Japanese site does not charge diners. Many small places take phone bookings in Japanese only — options are asking your hotel concierge to call, using a booking service, or choosing a place with online reservation. Popular counters book out weeks ahead, so reserve before you fly. Sort by Highest rated rather than default rankings, which can favor promoted or multilingual-booking listings.",
+ "facts": [
+  {
+   "claim": "3.50+ ≈ top 3%, 4.00+ ≈ top 0.07% per Tabelog",
+   "basis": "official_rules_via_guides"
+  },
+  {
+   "claim": "English-site booking fee ¥440/person; Japanese site free for diners",
+   "basis": "official_rules_via_guides"
+  },
+  {
+   "claim": "Many small restaurants are phone-only in Japanese",
+   "basis": "community_guides"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://tokyosensei.com/food/finding-and-booking-restaurants/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://moshicall.com/guides/tabelog-guide-for-tourists",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "tags": [
+  "Japan travel",
+  "restaurants",
+  "Tabelog",
+  "reservations"
+ ]
+}
