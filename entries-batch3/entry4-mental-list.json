@@ -1,0 +1,35 @@
+{
+ "type": "技巧",
+ "question": "脑子里一堆杂事，怎么一次性全交给 Muse 处理？",
+ "answer": "社区案例验证的交办方式：把清单原样倒给 Muse，不必整理分类，要求它逐件推进、每件完成回报、需要本人决定时才打断。给每件杂事补三要素能显著提高完成率：目标（做到什么算完）、边界（可花多少钱/可否对外联系/是否需先确认）、期限。涉及付款、预订、对外发送的事项默认先确认再执行；纯查询、整理、起草类可直接做完。Muse 跨天保持同一记忆，清单可以分多天滚动推进，用户只需在关键节点拍板。",
+ "facts": [
+  {
+   "claim": "整表交办、逐件回报是社区案例中的高频用法",
+   "basis": "community_cases"
+  },
+  {
+   "claim": "目标/边界/期限三要素提高完成率",
+   "basis": "inference"
+  },
+  {
+   "claim": "付款预订对外发送默认先确认",
+   "basis": "inference"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.useofmuse.com/guides/muse-for-getting-things-done/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "confidence": "single_source",
+ "language": "zh-CN",
+ "region": "",
+ "tags": [
+  "任务交办",
+  "杂事清单",
+  "Muse技巧"
+ ],
+ "valid_until": "2027-03-30"
+}
