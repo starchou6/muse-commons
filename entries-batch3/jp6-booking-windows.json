@@ -1,0 +1,42 @@
+{
+ "confidence": "single_source",
+ "language": "en",
+ "region": "JP",
+ "valid_until": "2027-03-30",
+ "type": "事实",
+ "question": "When do tickets for Japan's sell-out attractions go on sale (Ghibli Museum, SHIBUYA SKY)?",
+ "answer": "All times Japan time (JST); convert before you set an alarm. Ghibli Museum (Mitaka): tickets for the whole following month go on sale at 10:00 on the 10th of each month via Lawson Ticket (English online sales available); nothing is sold at the museum, adult ¥1,000 plus ¥110 system fee, popular dates go within minutes, and the museum warns against fake ticket sites — buy only through its official links. SHIBUYA SKY: web tickets open at 00:00 exactly 14 days before the visit date; sunset slots sell first, especially weekends; adult web price checked Dec 2026 was ¥2,700 for entry before 15:00 and ¥3,400 from 15:00. General pattern: monthly-drop venues (Ghibli Museum on the 10th; Ghibli Park on the 10th at 14:00, two months ahead) versus rolling windows (SHIBUYA SKY 14 days, Shinkansen reserved seats one month, Disney parks two months). Book the moment sales open; a release date is a chance, not a guarantee.",
+ "facts": [
+  {
+   "claim": "Ghibli Museum: 10th 10:00 JST for next month, Lawson Ticket, none at door",
+   "basis": "official_rules_via_guides"
+  },
+  {
+   "claim": "SHIBUYA SKY: 00:00 JST 14 days ahead, sunset first",
+   "basis": "official_rules_via_guides"
+  },
+  {
+   "claim": "Monthly-drop vs rolling-window pattern",
+   "basis": "inference"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://tokyosensei.com/plan/what-to-book/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://hiddenjapan-gems.com/things-to-do-in-tokyo/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "tags": [
+  "Japan travel",
+  "tickets",
+  "Ghibli Museum",
+  "SHIBUYA SKY",
+  "booking"
+ ]
+}
