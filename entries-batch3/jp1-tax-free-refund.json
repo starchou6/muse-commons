@@ -1,0 +1,36 @@
+{
+ "confidence": "verified",
+ "language": "en",
+ "region": "JP",
+ "valid_until": "2027-03-30",
+ "type": "事实",
+ "question": "How does tax-free shopping in Japan work after the November 2026 change?",
+ "answer": "Since 1 November 2026 Japan uses a refund system, not tax-free prices at the till. At a participating tax-free shop you pay the full tax-inclusive price, show your original passport, and register how the refund will be paid (each shop uses its own refund provider; skipping registration means no payout). Minimum spend is ¥5,000 before tax, per shop, per day. Before departing, within 90 days of purchase and BEFORE checking in your luggage, scan your passport at a tax-free procedure terminal in the international departure lobby: green means done, red means customs inspects the goods. At Narita, Haneda, Kansai, Chubu, Fukuoka, New Chitose and Naha the step can be done via Visit Japan Web on customs Wi-Fi. The consumption tax (10%, or 8% on food and non-alcoholic drinks) is refunded after customs confirms export; a refund-provider fee may be deducted. Goods must leave Japan with you; keep receipts and keep consumables unopened.",
+ "facts": [
+  {
+   "claim": "Refund system replaced at-till exemption on 2026-11-01",
+   "basis": "official_jnto"
+  },
+  {
+   "claim": "Minimum ¥5,000 before tax per shop per day; customs step within 90 days before baggage check-in",
+   "basis": "official_jnto"
+  },
+  {
+   "claim": "Green/red terminal result; Visit Japan Web option at 7 airports",
+   "basis": "official_jnto"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.japan.travel/en/us/blog/everything-you-need-to-know-japans-new-tax-free-shopping-system/",
+   "type": "official",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "tags": [
+  "Japan travel",
+  "tax-free",
+  "refund",
+  "shopping"
+ ]
+}
