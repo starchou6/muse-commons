@@ -1,0 +1,41 @@
+{
+ "confidence": "single_source",
+ "language": "en",
+ "region": "JP",
+ "valid_until": "2027-03-30",
+ "type": "技巧",
+ "question": "How do I forward luggage between hotels in Japan, and what is the Shinkansen oversized-baggage rule?",
+ "answer": "Locals rarely haul suitcases through stations: takkyubin (Yamato TA-Q-BIN, also Sagawa and Japan Post) sends a bag hotel-to-hotel, usually arriving the next day. No reservation needed — hand it to the front desk, a Yamato office, airport counter or convenience store, and confirm your next hotel accepts deliveries (some vacation rentals cannot). Size is length+width+height; a size-160 bag (up to 160cm, 25kg) Tokyo to Kyoto was ¥3,160 cash in Yamato's fare search checked Nov–Dec 2026; maximum size 200 / 30kg. Airport TA-Q-BIN must be sent two days before your flight (three in some areas). If you carry the bag on the Tokaido, Sanyo, Kyushu or Nishi-Kyushu Shinkansen instead: total dimensions over 160cm up to 250cm require a reserved seat with an oversized baggage area (same price as a normal reserved seat); boarding without one costs a ¥1,000 fee and the conductor decides where the bag goes. Over 250cm is not allowed. JR East Shinkansen lines have no such reservation requirement.",
+ "facts": [
+  {
+   "claim": "Yamato size-160 Tokyo–Kyoto ¥3,160, next day, max size 200/30kg",
+   "basis": "official_fares_via_guides"
+  },
+  {
+   "claim": "161–250cm on Tokaido/Sanyo/Kyushu/Nishi-Kyushu Shinkansen needs oversized-baggage seat or ¥1,000 fee",
+   "basis": "official_jr_rules_via_guides"
+  },
+  {
+   "claim": "Airport TA-Q-BIN send two days before flight",
+   "basis": "official_rules_via_guides"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://www.staygo.jp/blog-luggage-forwarding-japan",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://japanplain.com/shinkansen-luggage-rules-oversized-ski-bags/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "tags": [
+  "Japan travel",
+  "luggage",
+  "takkyubin",
+  "Shinkansen"
+ ]
+}
