@@ -1,0 +1,41 @@
+{
+ "type": "技巧",
+ "question": "热门预约/房间/票一直没空位，怎么让 Muse 盯着，有了再通知我？",
+ "answer": "社区多例报告的做法：把目标（机构/酒店/航司中转酒店等）、可接受的日期范围、检查频率和通知条件一次说清，让 Muse 建定时检查，无空位时保持沉默、出现空位才通知。关键边界：预订和付款属于锁定动作，提前约定是只通知还是可直接预订；若要直接预订，须预先给齐姓名、证件、支付方式并设价格上限，否则会出现占到位却因资料不全无法完成的情况（社区案例中确有占票成功但因未预给个人信息而未购成）。频率按稀缺程度定：普通预约每天 1 次足够，热门房源可一天数次；长期无结果时约定停止条件，避免无限检查。",
+ "facts": [
+  {
+   "claim": "定时检查+有空位才通知是社区反复出现的用法",
+   "basis": "community_cases"
+  },
+  {
+   "claim": "占位后因未预给个人信息无法完成购买",
+   "basis": "community_case_reported"
+  },
+  {
+   "claim": "预订/付款前应约定授权边界与价格上限",
+   "basis": "inference"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://musewins.dev/articles/held-the-ticket-watched-the-sky/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://automatewithrobby.fyi/blog/meta-muse-has-changed-my-life.html",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "confidence": "single_source",
+ "language": "zh-CN",
+ "region": "",
+ "tags": [
+  "预约监控",
+  "空位提醒",
+  "定时检查",
+  "Muse技巧"
+ ],
+ "valid_until": "2027-03-30"
+}
