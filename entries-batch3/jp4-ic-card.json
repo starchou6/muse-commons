@@ -1,0 +1,41 @@
+{
+ "confidence": "single_source",
+ "language": "en",
+ "region": "JP",
+ "valid_until": "2027-03-30",
+ "type": "事实",
+ "question": "Which IC card should a visitor to Japan get — iPhone vs Android, Welcome Suica validity and refunds?",
+ "answer": "iPhone users: add Suica/PASMO/ICOCA in Apple Wallet or use JR East's Welcome Suica Mobile app (valid 180 days from issue) and top up with a wallet card before landing. Android phones bought outside Japan almost never have the FeliCa/Osaifu-Keitai hardware mobile Suica requires, even with NFC — buy a physical card instead. Physical Welcome Suica has no deposit but is valid only 28 days including the purchase day, and the balance is never refunded, so load small amounts and spend it down. A regular Suica/PASMO/ICOCA costs a ¥500 deposit (refundable on return, minus a ¥220 handling fee for Suica) and suits trips over 28 days or repeat visits. One card works across most cities' trains, subways, buses, convenience stores and vending machines; physical top-ups are cash at station machines (max balance ¥20,000).",
+ "facts": [
+  {
+   "claim": "Welcome Suica physical 28 days incl. purchase day, no refund; Mobile 180 days, no refund",
+   "basis": "official_jr_east_via_guides"
+  },
+  {
+   "claim": "Non-Japan Android lacks FeliCa for mobile Suica",
+   "basis": "official_requirements_via_guides"
+  },
+  {
+   "claim": "Regular Suica ¥500 deposit, ¥220 refund handling fee",
+   "basis": "official_rules_via_guides"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://tokyo-notes.com/welcome-suica-expiry-refund",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://thejapanode.com/guides/suica-welcome-suica-guide",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "tags": [
+  "Japan travel",
+  "Suica",
+  "IC card",
+  "transport"
+ ]
+}
