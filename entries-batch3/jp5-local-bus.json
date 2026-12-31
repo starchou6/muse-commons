@@ -1,0 +1,41 @@
+{
+ "confidence": "single_source",
+ "language": "en",
+ "region": "JP",
+ "valid_until": "2027-03-30",
+ "type": "技巧",
+ "question": "How do local buses in Japan work — which door, numbered tickets, and when do I pay?",
+ "answer": "Japan runs two bus systems. Flat-fare city buses: board at the front, pay or tap your IC card when boarding, exit at the rear. Distance-fare buses (most regional and rural routes): board at the rear door, take a numbered paper ticket (seiriken) from the dispenser — or tap your IC card on boarding instead — watch the fare board above the driver where the fare under your ticket number rises as you travel, press the stop button when your stop is announced, then pay at the front when getting off: drop the ticket plus exact cash into the fare box, or tap the IC card again. The fare box gives no change; use its change machine for ¥1,000 notes before your stop. Losing the numbered ticket usually means paying the maximum fare. IC acceptance is patchy outside big cities — some operators (e.g. Nohi Bus around Takayama/Shirakawa-go) are cash-only — so carry coins and small notes. If unsure, watch which door locals use: front door open means pay first, rear door open means take a ticket and pay later.",
+ "facts": [
+  {
+   "claim": "Two systems: flat-fare pay-on-boarding vs distance-fare rear-board numbered ticket pay-on-exit",
+   "basis": "community_guides"
+  },
+  {
+   "claim": "Lost numbered ticket = maximum fare; fare box gives no change",
+   "basis": "community_guides"
+  },
+  {
+   "claim": "Some regional operators cash-only, no IC",
+   "basis": "community_guides"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://beyondnagoya.com/basics/how-to-ride-local-buses-japan/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  },
+  {
+   "url": "https://tabi-atogaki.com/en/blog/bus1/",
+   "type": "community",
+   "checked_at": "2026-12-30"
+  }
+ ],
+ "tags": [
+  "Japan travel",
+  "bus",
+  "rural",
+  "transport"
+ ]
+}
